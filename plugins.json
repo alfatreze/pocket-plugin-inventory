@@ -85,6 +85,17 @@
       "requires_input": true,
       "pupdate": { "phase": "after" },
       "links": ["https://github.com/uniplexed/neomillie"]
+    },
+    {
+      "id": "rom-builder",
+      "repo": "mattpannella/pocket-plugin-rom-builder",
+      "name": "Arcade ROM Builder",
+      "author": "mattpannella",
+      "description": "Builds arcade ROMs from MRAs shipped with arcade cores.",
+      "tags": ["arcade", "roms", "mra"],
+      "requires_input": false,
+      "pupdate": { "phase": "after" },
+      "links": []
     }
   ]
 }
